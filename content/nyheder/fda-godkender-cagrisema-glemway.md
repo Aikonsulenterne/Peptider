@@ -5,7 +5,7 @@ tag: "Regulering"
 tone: "lilac"
 teaser: "Novo Nordisk har fået sit nye middel mod overvægt godkendt af de amerikanske myndigheder. Meddelelsen siger ikke noget om Danmark."
 image: "/img/fda-godkender-cagrisema-glemway.jpg"
-imageAlt: "Farverige kugler på ensfarvet baggrund"
+imageAlt: "To rækker hvide kugler med én gul kugle på lilla baggrund"
 source:
   name: "Novo Nordisk, selskabsmeddelelse nr. 74/2026"
   url: "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
