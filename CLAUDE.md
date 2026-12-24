@@ -62,13 +62,25 @@ peptides: ["bpc-157"]        # slugs fra content/peptider
 ---
 ```
 
-Billede: `python3 tools/render.py public/img/<slug>.jpg <frø>` (vælg et nyt tal som frø).
+Billede: se afsnittet "Billeder".
 
 ## Peptidprofil: `content/peptider/<slug>.md`
 
 Felter: `name`, `status` (`ikke-godkendt` | `doping` | `receptpligtig` | `ny`), `area`, `teaser`, `short`,
 `updated`, `image`, `imageAlt`, `facts` (liste af `label`/`value`), `sources` (liste af `name`/`url`),
 og `fresh: true` hvis stoffet skal vises under "Nye peptider". Opdater `updated`, hver gang profilen ændres.
+
+## Billeder
+
+Nicholas fravalgte den 24. december 2026 de renderede kugler. Sitet bruger nu rigtige fotos, og de skal være forskellige.
+
+- Find et foto på Pexels (søg med WebSearch, `allowed_domains: pexels.com`), og hent det med
+  `python3 tools/photo.py <pexels-id> public/img/<navn>.jpg`. Id'et er tallet sidst i fotoets adresse.
+- **Se på billedet, før du bruger det** (åbn filen). Skriv `imageAlt` ud fra det, du ser.
+- Fotoet skal passe til emnet: laboratorium, træning, søvn, hudpleje, apotek og lignende.
+- **Aldrig:** kanyler og sprøjter, ansigter, før-og-efter-billeder, kropsidealer, synlige varemærker.
+- Brug ikke et foto, der allerede ligger i `public/img/`, til en ny artikel. Kilderne står i `public/img/KILDER.md`.
+- `tools/render.py` er kun en nødløsning, hvis Pexels ikke kan nås.
 
 ## Før commit
 

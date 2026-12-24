@@ -5,8 +5,8 @@ tag: "Lovlighed"
 tone: "pink"
 cover: true
 teaser: "BPC-157, TB-500 og GHK-Cu bliver flittigt omtalt på sociale medier. Hvad siger Anti Doping Danmark om dem?"
-image: "/img/kaede-lilla.jpg"
-imageAlt: "En kæde af farvede kugler på lilla baggrund. Formen minder om en peptidkæde."
+image: "/img/kolber-farver.jpg"
+imageAlt: "Kolber med farvede væsker set oppefra"
 source:
   name: "Anti Doping Danmark: Peptider"
   url: "https://www.antidoping.dk/undervisning/dopingstoffer-og-metoder/peptider"

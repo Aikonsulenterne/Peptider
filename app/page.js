@@ -58,7 +58,7 @@ export default function Home() {
               <h2>Nye <span className="it">peptider</span></h2>
               <p style={{ maxWidth: 460 }}>Hørt om et nyt peptid? Her samler vi det seneste fra forskningen, myndighederne og de sociale medier.</p>
             </div>
-            <img src="/img/kaede-lys.jpg" alt="En kæde af kugler på lys lilla baggrund, der stiger opad" loading="lazy" />
+            <img src="/img/kolber-hylde.jpg" alt="Rundbundede kolber på en hylde" loading="lazy" />
           </div>
           <div className="grid4">
             {fresh.map((p) => (
