@@ -73,3 +73,16 @@ og `fresh: true` hvis stoffet skal vises under "Nye peptider". Opdater `updated`
 ## Før commit
 
 Kør `npm run build`. Fejler det, må der ikke pushes.
+
+## Video: `content/videoer/<slug>.md`
+
+Siden `/videoer` samler videoer, hvor læseren kan blive klogere. Den dukker først op i menuen, når der ligger mindst én fil i mappen.
+
+Felter: `title`, `channel`, `url`, `language` (`Dansk` | `Engelsk`), `minutes`, `why` (én sætning om, hvad man lærer),
+`added` (dato i anførselstegn) og `peptides` (slugs).
+
+- **Se hele videoen først.** En video må kun ligge i `content/videoer/`, når et menneske har set den fra start til slut.
+  Agenter kan ikke se video. De lægger forslag i `content/kladder/videoer.md`, og Nicholas godkender.
+- **Ingen sælgere.** Ingen videoer fra kanaler, der sælger peptider, har rabatkoder eller henviser til forhandlere.
+- **Ingen dosering.** En video, der fortæller, hvor meget eller hvor tit man skal tage et stof, kommer ikke med.
+- **Kun link.** Videoer indlejres ikke på siden. Vi linker til YouTube.
