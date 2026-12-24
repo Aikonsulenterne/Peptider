@@ -21,11 +21,9 @@ export default function Home() {
       <main className="wrap">
         <section className="section grid2" style={{ display: 'grid', gap: 20 }}>
           <div className="block lilac">
-            <p className="eyebrow">Vores vision</p>
             <h2 className="h-lg">{site.vision}</h2>
           </div>
           <div className="block yellow">
-            <p className="eyebrow">Vores mission</p>
             <h2 className="h-lg">{site.mission}</h2>
             <p>Vi sælger ikke peptider og linker heller ikke til dem, der gør. Vi viser dig, hvad forskerne ved, og hvor de stadig mangler svar.</p>
           </div>

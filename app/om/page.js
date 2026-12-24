@@ -13,8 +13,8 @@ export default function Om() {
       <main className="wrap narrow stack" style={{ gap: 28, paddingTop: 24 }}>
         <h1 className="h-xl">Om <span className="it">{site.name}</span></h1>
         <section className="grid2">
-          <div className="block lilac"><p className="eyebrow">Vores vision</p><h2 className="h-lg">{site.vision}</h2></div>
-          <div className="block yellow"><p className="eyebrow">Vores mission</p><h2 className="h-lg">{site.mission}</h2></div>
+          <div className="block lilac"><h2 className="h-lg">{site.vision}</h2></div>
+          <div className="block yellow"><h2 className="h-lg">{site.mission}</h2></div>
         </section>
 
         <section className="block sand">

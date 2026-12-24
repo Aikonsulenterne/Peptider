@@ -9,8 +9,8 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://example.com',
   // Sæt til formularens adresse hos din nyhedsbrevsudbyder. Tom = formularen viser "åbner snart".
   newsletterAction: process.env.NEXT_PUBLIC_NEWSLETTER_ACTION || '',
-  vision: 'Alle i Danmark skal kunne se, hvad vi ved om virkninger og risici, før de tager stilling til peptider.',
-  mission: 'Vi samler nyheder om peptider ét sted og holder påstandene op mod forskningen.',
+  vision: 'Du skal kunne se, hvad vi faktisk ved om virkning og risiko, før du tager stilling til peptider.',
+  mission: 'Vi samler det nye om peptider ét sted og tjekker påstandene mod forskningen.',
 };
 
 export const statuses = {

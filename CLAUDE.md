@@ -76,13 +76,19 @@ Kør `npm run build`. Fejler det, må der ikke pushes.
 
 ## Video: `content/videoer/<slug>.md`
 
-Siden `/videoer` samler videoer, hvor læseren kan blive klogere. Den dukker først op i menuen, når der ligger mindst én fil i mappen.
+Siden `/videoer` samler videoer, hvor læseren kan blive klogere. Videoagenten lægger én ny på om ugen.
 
-Felter: `title`, `channel`, `url`, `language` (`Dansk` | `Engelsk`), `minutes`, `why` (én sætning om, hvad man lærer),
-`added` (dato i anførselstegn) og `peptides` (slugs).
+Felter: `title`, `channel`, `url`, `language` (`Dansk` | `Engelsk`), `why` (én sætning om, hvad videoen handler om),
+`added` (dato i anførselstegn), `watched` (`true`, når et menneske har set hele videoen) og `peptides` (slugs).
 
-- **Se hele videoen først.** En video må kun ligge i `content/videoer/`, når et menneske har set den fra start til slut.
-  Agenter kan ikke se video. De lægger forslag i `content/kladder/videoer.md`, og Nicholas godkender.
-- **Ingen sælgere.** Ingen videoer fra kanaler, der sælger peptider, har rabatkoder eller henviser til forhandlere.
-- **Ingen dosering.** En video, der fortæller, hvor meget eller hvor tit man skal tage et stof, kommer ikke med.
+Nicholas besluttede den 24. december 2026, at videoer må lægges på uden at være set igennem. Til gengæld gælder:
+
+- **Tjek kanalen.** Slå titel og kanal op hos YouTube (`https://www.youtube.com/oembed?url=<video>&format=json`).
+  Findes videoen ikke, kommer den ikke med.
+- **Ingen sælgere.** Ingen kanaler fra klinikker, netapoteker eller butikker, der sælger peptider eller receptpligtig
+  medicin, og ingen kanaler med rabatkoder.
+- **Ingen dosering eller løfter i titlen.** Lover titlen et resultat, eller handler den om doser, kommer videoen ikke med.
+- **Skriv ikke mere, end du ved.** `why` må kun bygge på titlen. Påstå aldrig, at vi har set en video, vi ikke har set.
+- **Siden siger det ærligt.** Teksten øverst på `/videoer` fortæller, at videoerne ikke alle er set igennem. Den må ikke fjernes.
 - **Kun link.** Videoer indlejres ikke på siden. Vi linker til YouTube.
+- **Fjern ved tvivl.** Melder en læser eller Nicholas, at en video giver dosering eller købshjælp, fjernes den samme dag.
