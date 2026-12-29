@@ -72,8 +72,11 @@ Not tested, because it does not exist yet: the Vercel deployment, Search Console
    `/sitemap.xml`. For the agents, create a Google Cloud service account, add it as a user on the property,
    and store its JSON key as a secret. The agents must not depend on Nicholas's computer being on.
 5. **Schedule the agents** (table below) as cloud tasks that check out the repo.
-6. **Newsletter.** Pick a provider, set `NEXT_PUBLIC_NEWSLETTER_ACTION` to its form URL. Until then the
-   site shows "Nyhedsbrevet åbner snart". A privacy text is needed before this goes live.
+6. **Newsletter.** The site publishes its news as RSS at `/feed.xml` (put `nyhedsbrev: false` in an article to leave
+   it out). Suggested provider, awaiting Nicholas: MailerLite, where an "RSS campaign" checks the feed weekly and only
+   sends when there is something new. That needs the paid Comfort plan. Nicholas must create the account. Then: turn on
+   double opt-in, match the form field name in `lib/ui.js` to the provider's, set `NEXT_PUBLIC_NEWSLETTER_ACTION`, and
+   publish a privacy text naming who is responsible. Until then the sign-up form stays hidden.
 
 ## Agents
 
@@ -129,7 +132,7 @@ Semrush costs API units per row. Cap the clustering run at about 300 units and u
 
 ## Not built yet
 
-- Video and interview pages (no content yet), skincare section, RSS feed, cookie and privacy pages,
+- Video and interview pages (no content yet), skincare section, cookie and privacy pages,
   site search, the "Wegovy pris" price page, a custom 404 page.
 
 ## First session checklist

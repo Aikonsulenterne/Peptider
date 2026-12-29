@@ -117,3 +117,12 @@ Nicholas besluttede den 24. december 2026, at videoer må lægges på uden at v�
 - **Siden siger det ærligt.** Teksten øverst på `/videoer` fortæller, at videoerne ikke alle er set igennem. Den må ikke fjernes.
 - **Kun link.** Videoer indlejres ikke på siden. Vi linker til YouTube.
 - **Fjern ved tvivl.** Melder en læser eller Nicholas, at en video giver dosering eller købshjælp, fjernes den samme dag.
+
+## Podcast: `content/podcasts/<slug>.md`
+
+Siden `/podcasts` samler afsnit fra andres podcasts. Nicholas bad om den den 29. december 2026.
+
+Felter: `title`, `channel`, `url`, `language`, `why`, `published` og `added` (datoer i anførselstegn), `heard` (`true`,
+når et menneske har hørt hele afsnittet) og `peptides`. Der gælder samme regler som for video: ingen sælgere eller
+rabatkoder, ingen doser eller løfter i titlen, `why` bygger kun på titlen, og vi linker kun. Titel, podcast og link
+skal være slået op i Spotify. Ved vi ikke, hvem der står bag, kommer afsnittet ikke med. Teksten øverst på siden må ikke fjernes.
