@@ -83,5 +83,10 @@ Færdig siden sidst: Profilen om tirzepatid (Mounjaro og Zepbound) blev skrevet 
 | Hårtab | hårtab mænd | 390 | 18 | Information | /haartab |
 | Hårtab | peptider hår | 20 | 0 | ingen data | /haartab |
 | Hårtab | hårtab vægttab | 20 | 0 | ingen data | /haartab |
+| Hårtab | minoxidil | 12.100 | 17 | Information | /minoxidil-finasterid |
+| Hårtab | finasterid | 4.400 | 23 | Information | /minoxidil-finasterid |
+| Hårtab | høje tindinger | 590 | 14 | Information | /minoxidil-finasterid |
+| Hårtab | skaldethed | 590 | 13 | Information | /minoxidil-finasterid |
+| Hårtab | finasterid bivirkninger | 480 | 13 | Information | /minoxidil-finasterid |
 
 "Ingen data" betyder, at Semrush ikke returnerede søgeordet. Det er ikke det samme som, at ingen søger på det.

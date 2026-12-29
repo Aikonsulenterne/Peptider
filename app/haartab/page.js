@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { Header } from '../../lib/ui';
 
 export const metadata = {
-  title: 'Hårtab, vægttabsmedicin og peptider',
-  description: 'Kan Wegovy og Mounjaro give hårtab, og kan GHK-Cu få håret til at gro? Se, hvad forsøgene viser, og hvorfor kvinder ser ud til at være mest udsat.',
+  title: 'Hårtab hos kvinder og mænd: årsager og peptider',
+  description: 'Hvorfor taber kvinder håret? Læs om arv, overgangsalder, Wegovy og Mounjaro, og se, om peptider som GHK-Cu kan få det til at gro igen.',
 };
 
 const src = {
@@ -14,6 +14,11 @@ const src = {
   comment: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13280097/',
   ghk: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13610439/',
   scalp: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11992372/',
+  cochrane: 'https://pubmed.ncbi.nlm.nih.gov/27225981/',
+  meno: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12860752/',
+  horm: 'https://pubmed.ncbi.nlm.nih.gov/42755697/',
+  te: 'https://pubmed.ncbi.nlm.nih.gov/33541773/',
+  areata: 'https://pubmed.ncbi.nlm.nih.gov/37870096/',
   penta: 'https://pubmed.ncbi.nlm.nih.gov/27030543/',
   fda: 'https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks',
 };
@@ -76,12 +81,21 @@ export default function Haartab() {
             <h3 style={{ marginTop: 28 }}>Rammer det især kvinder?</h3>
             <p>Det ser sådan ud. I producentens forsøg med tirzepatid, stoffet i Mounjaro, meldte 7,1 % af kvinderne om hårtab mod 0,5 % af mændene. Tallene er gengivet i en gennemgang fra 2026. Forskerne ved ikke, hvorfor forskellen er så stor.</p>
 
-            <h3 style={{ marginTop: 28 }}>Hvorfor sker det?</h3>
+            <h3 style={{ marginTop: 28 }}>Hvorfor sker det med vægttabsmedicin?</h3>
             <p>Den mest udbredte forklaring er selve vægttabet. Når kiloene forsvinder hurtigt, kan det stresse kroppen, så flere hår end normalt går i hvile og falder af. Det hedder telogent effluvium og ses også efter fedmeoperationer. Mangel på for eksempel jern kan måske også spille ind, når man spiser mindre.</p>
             <p>Det er ikke bevist, at medicinen i sig selv er årsagen. Der mangler forsøg, som er lavet for at undersøge netop det.</p>
 
             <h3 style={{ marginTop: 28 }}>Vokser håret ud igen?</h3>
             <p>Telogent effluvium er normalt forbigående. I forsøgene med Wegovy kom de fleste sig, mens de fortsatte behandlingen. Har du arveligt hårtab i forvejen, kan det blive mere synligt.</p>
+
+            <h3 style={{ marginTop: 28 }}>Hvad kan ellers give hårtab hos kvinder?</h3>
+            <ul>
+              <li><strong>Arveligt hårtab</strong> er den mest almindelige type hos kvinder. Hårene bliver lidt efter lidt tyndere og kortere.</li>
+              <li><strong>Overgangsalderen</strong> hænger sammen med mere hårtab. I de studier, som en gennemgang fra 2026 samlede, begyndte de fleste tilfælde efter overgangsalderen. Forskerne kan endnu ikke forklare præcis, hvilken rolle hormonerne spiller.</li>
+              <li><strong>En fødsel eller et pludseligt vægttab</strong> kan få mange hår til at falde af på én gang. Det går oftest over igen.</li>
+              <li><strong>Pletvis hårtab</strong> (alopecia areata) er en sygdom, hvor immunforsvaret angriber hårsækkene. Den rammer både kvinder og mænd.</li>
+            </ul>
+            <p>Se også, hvad forsøgene viser om <Link href="/minoxidil-finasterid">minoxidil og finasterid</Link>.</p>
 
             <h3 style={{ marginTop: 28 }}>Kan peptider få håret til at gro?</h3>
             <p>Det ved man ikke nok om. Forsøgene med mennesker er små:</p>
@@ -107,6 +121,7 @@ export default function Haartab() {
           <div className="pillrow" style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
             <Link className="btn" href="/bivirkninger-wegovy-ozempic">Bivirkninger ved Wegovy og Ozempic</Link>
             <Link className="btn" href="/peptider/tirzepatid">Tirzepatid</Link>
+            <Link className="btn" href="/minoxidil-finasterid">Minoxidil og finasterid</Link>
             <Link className="btn" href="/peptider/ghk-cu">GHK-Cu</Link>
           </div>
         </section>
@@ -121,6 +136,11 @@ export default function Haartab() {
           <a className="src small" href={src.ghk}>Pharmaceutics, 2026: gennemgang af GHK-Cu</a>
           <a className="src small" href={src.scalp}>JAAD International, 2025: kobberpeptider og to lægemidler i hovedbunden</a>
           <a className="src small" href={src.penta}>Journal of Cosmetic Dermatology, 2016: peptidet GPIGS</a>
+          <a className="src small" href={src.cochrane}>Cochrane, 2016: arveligt hårtab hos kvinder</a>
+          <a className="src small" href={src.meno}>American Journal of Clinical Dermatology, 2026: overgangsalder og hud</a>
+          <a className="src small" href={src.horm}>Climacteric, 2026: hormoner og hårtab hos kvinder</a>
+          <a className="src small" href={src.te}>Journal of Dermatological Science, 2021: telogent effluvium</a>
+          <a className="src small" href={src.areata}>Cochrane, 2023: pletvis hårtab</a>
           <a className="src small" href={src.fda}>FDA: stoffer med betydelige sikkerhedsrisici</a>
           <p className="small muted">Forsøgene med Wegovy og Mounjaro er betalt af producenterne. Sidst opdateret 29. december 2026. Siden kan ikke erstatte indlægssedlen eller lægens råd.</p>
         </section>
