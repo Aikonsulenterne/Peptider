@@ -5,8 +5,8 @@ export const site = {
   tagline: 'peptider uden hype',
   description:
     'Sekvens er et uafhængigt dansk medie om peptider. Vi holder påstandene op mod forskningen og viser dig, hvor oplysningerne kommer fra.',
-  // Sæt NEXT_PUBLIC_SITE_URL i Vercel, når domænet er købt.
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://example.com',
+  // peptiden.dk sender videre til www, så www er den rigtige adresse. NEXT_PUBLIC_SITE_URL kan overskrive den.
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.peptiden.dk',
   // Sæt til formularens adresse hos din nyhedsbrevsudbyder. Tom = formularen viser "åbner snart".
   newsletterAction: process.env.NEXT_PUBLIC_NEWSLETTER_ACTION || '',
   vision: 'Du skal kunne se, hvad vi faktisk ved om virkning og risiko, før du tager stilling til peptider.',

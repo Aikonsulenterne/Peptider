@@ -64,8 +64,8 @@ Not tested, because it does not exist yet: the Vercel deployment, Search Console
 1. **Repo.** Done: `Aikonsulenterne/Peptider`. Nicholas decided on 21 December that the repo may live under
    the AIK GitHub account, so the earlier rule about keeping it outside AIK no longer applies to the repo.
    Do not use AIK or Mindforward channels or secrets here unless he says so. Publishing = `main`.
-2. **Vercel.** Nicholas imports the repo. Set `NEXT_PUBLIC_SITE_URL` to the final domain. Until it is set,
-   the sitemap and canonical URLs point at `https://example.com`, which must not go to Google.
+2. **Vercel.** Nicholas imports the repo. Done. The live site is `https://www.peptiden.dk`
+   (`peptiden.dk` redirects to it). That address is the default in `site.config.mjs`, so `NEXT_PUBLIC_SITE_URL` is optional.
 3. **Domain.** Not bought yet. `sekvens.dk`, `sekvens.nu` and `sekvens.io` are taken. Nicholas buys the
    domain at Simply.com, where he manages DNS, then adds it in Vercel.
 4. **Search Console.** Add the domain property, verify with a DNS TXT record at Simply.com, submit
