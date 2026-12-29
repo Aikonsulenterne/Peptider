@@ -78,6 +78,7 @@ Billede: se afsnittet "Billeder".
 
 Felter: `name`, `status` (`ikke-godkendt` | `doping` | `receptpligtig` | `godkendt-usa` | `ny`), `area`,
 `topic` (`Vægttab` | `Skader` | `Hud` | `Træning` | `Betændelse`; filteret i peptidfinderen),
+`alsoTopics` (valgfri liste, hvis stoffet også omtales for noget andet, fx `["Hår"]`),
 `evidence` (1 = kun celler og dyr, 2 = små forsøg med mennesker, 3 = store forsøg med mennesker; siger intet om virkning),
 `aliases` (andre navne og stavemåder, folk søger på), `teaser`, `short`,
 `updated`, `image`, `imageAlt`, `facts` (liste af `label`/`value`), `sources` (liste af `name`/`url`),

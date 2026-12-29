@@ -3,6 +3,7 @@ name: "GHK-Cu"
 status: "ikke-godkendt"
 area: "Hud"
 topic: "Hud"
+alsoTopics: ["Hår"]
 evidence: 2
 aliases: ["ghk cu", "kobberpeptid", "kobber", "hår", "rynker"]
 teaser: "Du kender måske kobberpeptidet fra din hudcreme. Det sælges også til indsprøjtning."
