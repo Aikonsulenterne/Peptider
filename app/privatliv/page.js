@@ -3,7 +3,7 @@ import { site } from '../../site.config.mjs';
 import { Header } from '../../lib/ui';
 
 export const metadata = {
-  title: 'Privatliv',
+  title: 'Privatliv og cookies',
   description: `Se, hvilke oplysninger ${site.name} får om dig, hvad de bruges til, og hvordan du får dem slettet.`,
 };
 
@@ -32,6 +32,14 @@ export default function Privatliv() {
           <div className="qhead"><h2>Når du læser med</h2></div>
           <div className="prose">
             <p>Siden ligger hos firmaet Vercel, og skrifttyperne hentes fra Google. For at kunne vise dig siden får begge din IP-adresse og tekniske oplysninger om din browser. Vi bruger dem ikke til at finde ud af, hvem du er. Begge firmaer er amerikanske, så oplysningerne kan blive behandlet i USA.</p>
+          </div>
+        </section>
+
+        <section id="cookies" className="block sand">
+          <div className="qhead"><h2>Cookies</h2></div>
+          <div className="prose">
+            <p>Vi sætter ingen cookies og gemmer heller ikke andet i din browser. Derfor møder du ikke en boks, hvor du skal sige ja eller nej.</p>
+            <p>Vi linker til blandt andre YouTube og Spotify. Klikker du på et link, er det deres regler for cookies, der gælder.</p>
           </div>
         </section>
 
