@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { site } from '../site.config.mjs';
 import { allNews, allPeptides } from '../lib/content';
-import { Header, NewsCard, PeptideRow } from '../lib/ui';
+import { Header, NewsCard, finderItems } from '../lib/ui';
+import Finder from '../lib/Finder';
 
 export default function Home() {
   const news = allNews();
@@ -22,11 +23,17 @@ export default function Home() {
         <section className="section grid2" style={{ display: 'grid', gap: 20 }}>
           <div className="block lilac">
             <h2 className="h-lg">{site.vision}</h2>
+            <Link href="/hvad-er-peptider" className="btn big" style={{ alignSelf: 'flex-start', marginTop: 'auto' }}>Ny her? Hvad er peptider?</Link>
           </div>
           <div className="block yellow">
             <h2 className="h-lg">{site.mission}</h2>
             <p>Vi sælger ikke peptider og linker heller ikke til dem, der gør. Vi viser dig, hvad forskerne ved, og hvor de stadig mangler svar.</p>
           </div>
+        </section>
+
+        <section className="section" id="find-peptid">
+          <h2 className="h-xl">Slå et <span className="it">peptid</span> op</h2>
+          <Finder items={finderItems(peptides)} />
         </section>
 
         <section className="section">
@@ -69,12 +76,6 @@ export default function Home() {
               </Link>
             ))}
           </div>
-        </section>
-
-        <section className="section" style={{ paddingTop: 72 }}>
-          <h2 className="h-xl">Peptider <span className="it">A–Å</span></h2>
-          <p className="muted" style={{ maxWidth: 640 }}>Slå et peptid op, og se, hvad det bliver omtalt for, hvad forskerne har undersøgt, og hvilke risici vi kender til.</p>
-          <div className="plist">{peptides.map((p) => <PeptideRow key={p.slug} p={p} />)}</div>
         </section>
 
         <section className="section">

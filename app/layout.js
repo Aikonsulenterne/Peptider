@@ -22,7 +22,8 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        {children}
+        <a href="#indhold-top" className="skip">Gå til indholdet</a>
+        <div id="indhold-top">{children}</div>
         <Footer />
       </body>
     </html>

@@ -1,8 +1,11 @@
 ---
 name: "KPV"
-status: "ny"
+status: "ikke-godkendt"
 fresh: true
 area: "Betændelse"
+topic: "Betændelse"
+evidence: 1
+aliases: ["tarm"]
 teaser: "Kan det dæmpe betændelse? FDA har ikke fundet data om brug hos mennesker."
 short: "KPV består af tre aminosyrer og omtales som et muligt middel mod betændelse. FDA har ikke fundet data om brug af stoffet hos mennesker."
 updated: "2026-12-29"

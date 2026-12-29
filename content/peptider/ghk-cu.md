@@ -2,6 +2,9 @@
 name: "GHK-Cu"
 status: "ikke-godkendt"
 area: "Hud"
+topic: "Hud"
+evidence: 2
+aliases: ["ghk cu", "kobberpeptid", "kobber", "hår", "rynker"]
 teaser: "Du kender måske kobberpeptidet fra din hudcreme. Det sælges også til indsprøjtning."
 short: "Som creme eller serum er GHK-Cu lovlig kosmetik, men forsøgene med mennesker er få og små. Som indsprøjtning er stoffet ikke godkendt, og vi har ikke fundet ét kontrolleret forsøg med mennesker."
 updated: "2026-12-29"

@@ -33,12 +33,14 @@ export default function Om() {
           </div>
         </section>
 
+        {site.contactEmail && (
         <section className="block sand">
           <div className="qhead"><h2>Fandt du en fejl?</h2></div>
           <div className="prose">
-            <p>Skriv til os på [KONTAKT-MAIL]. Så retter vi fejlen og fortæller, hvad vi har ændret.</p>
+            <p>Skriv til os på <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Så retter vi fejlen og fortæller, hvad vi har ændret.</p>
           </div>
         </section>
+        )}
       </main>
     </>
   );

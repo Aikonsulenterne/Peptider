@@ -2,6 +2,9 @@
 name: "Melanotan II"
 status: "ikke-godkendt"
 area: "Bruning"
+topic: "Hud"
+evidence: 2
+aliases: ["melanotan 2", "bruning", "brun", "solarie"]
 teaser: "Brun hud uden sol? Læger har beskrevet tilfælde af modermærkekræft efter brug af stoffet."
 short: "Melanotan II sælges på nettet med løfter om brun hud. Stoffet er ikke godkendt som lægemiddel. Læger har beskrevet alvorlige hændelser efter brug, men de enkelte tilfælde kan ikke i sig selv vise, hvad årsagen var."
 updated: "2026-12-29"

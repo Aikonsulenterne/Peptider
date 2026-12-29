@@ -1,8 +1,11 @@
 ---
 name: "Retatrutid"
-status: "ny"
+status: "ikke-godkendt"
 fresh: true
 area: "Vægttab"
+topic: "Vægttab"
+evidence: 3
+aliases: ["retatrutide", "reta"]
 teaser: "Eli Lilly undersøger et middel til vægttab, der aktiverer receptorer for tre hormoner."
 short: "Retatrutid har givet store vægttab i forsøg med mennesker, men det er ikke godkendt endnu. Det, der sælges på nettet, er ikke det samme som medicinen i forsøgene, og ingen har kontrolleret indholdet."
 updated: "2026-12-29"

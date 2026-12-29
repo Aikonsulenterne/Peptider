@@ -76,7 +76,10 @@ Billede: se afsnittet "Billeder".
 
 ## Peptidprofil: `content/peptider/<slug>.md`
 
-Felter: `name`, `status` (`ikke-godkendt` | `doping` | `receptpligtig` | `ny`), `area`, `teaser`, `short`,
+Felter: `name`, `status` (`ikke-godkendt` | `doping` | `receptpligtig` | `godkendt-usa` | `ny`), `area`,
+`topic` (`Vægttab` | `Skader` | `Hud` | `Træning` | `Betændelse`; filteret i peptidfinderen),
+`evidence` (1 = kun celler og dyr, 2 = små forsøg med mennesker, 3 = store forsøg med mennesker; siger intet om virkning),
+`aliases` (andre navne og stavemåder, folk søger på), `teaser`, `short`,
 `updated`, `image`, `imageAlt`, `facts` (liste af `label`/`value`), `sources` (liste af `name`/`url`),
 og `fresh: true` hvis stoffet skal vises under "Nye peptider". Opdater `updated`, hver gang profilen ændres.
 

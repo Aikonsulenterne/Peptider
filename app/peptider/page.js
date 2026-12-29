@@ -1,5 +1,6 @@
 import { allPeptides } from '../../lib/content';
-import { Header, PeptideRow } from '../../lib/ui';
+import { Header, finderItems } from '../../lib/ui';
+import Finder from '../../lib/Finder';
 
 export const metadata = {
   title: 'Peptider A–Å',
@@ -14,7 +15,7 @@ export default function PeptideIndex() {
       <main className="wrap section">
         <h1 className="h-xl">Peptider <span className="it">A–Å</span></h1>
         <p className="muted" style={{ maxWidth: 640 }}>Slå et peptid op, og se, hvad det bliver omtalt for, hvad forskerne har undersøgt, og hvilke risici vi kender til.</p>
-        <div className="plist">{peptides.map((p) => <PeptideRow key={p.slug} p={p} />)}</div>
+        <Finder items={finderItems(peptides)} />
       </main>
     </>
   );

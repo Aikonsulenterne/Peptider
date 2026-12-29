@@ -2,7 +2,7 @@ import { site } from '../site.config.mjs';
 import { allNews, allPeptides, allVideos } from '../lib/content';
 
 export default function sitemap() {
-  const fixed = ['', '/nyheder', '/peptider', '/lovlighed', '/om'].map((p) => ({ url: site.url + p }));
+  const fixed = ['', '/hvad-er-peptider', '/nyheder', '/peptider', '/lovlighed', '/om'].map((p) => ({ url: site.url + p }));
   const news = allNews().map((n) => ({ url: `${site.url}/nyheder/${n.slug}`, lastModified: n.date }));
   const peptides = allPeptides().map((p) => ({ url: `${site.url}/peptider/${p.slug}`, lastModified: p.updated }));
   const videos = allVideos().length > 0 ? [{ url: `${site.url}/videoer` }] : [];

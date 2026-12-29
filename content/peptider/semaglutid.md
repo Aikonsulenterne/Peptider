@@ -2,6 +2,9 @@
 name: "Semaglutid"
 status: "receptpligtig"
 area: "Vægttab"
+topic: "Vægttab"
+evidence: 3
+aliases: ["semaglutide", "wegovy", "ozempic", "rybelsus", "glp-1"]
 teaser: "Det aktive stof i Wegovy og Ozempic. Hvilke bivirkninger kender vi?"
 short: "Semaglutid er det aktive stof i Wegovy og Ozempic. Begge lægemidler er godkendt og kræver en recept fra lægen."
 updated: "2026-12-29"

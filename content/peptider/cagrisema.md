@@ -1,8 +1,11 @@
 ---
 name: "CagriSema"
-status: "ny"
+status: "godkendt-usa"
 fresh: true
 area: "Vægttab"
+topic: "Vægttab"
+evidence: 3
+aliases: ["glemway", "cagrilintid"]
 teaser: "Novo Nordisk kombinerer cagrilintid og semaglutid i et middel mod overvægt."
 short: "CagriSema kombinerer cagrilintid og semaglutid og er godkendt i USA under navnet Glemway. I forsøg tabte deltagerne omkring en femtedel af deres vægt, men otte ud af ti fik gener fra mave og tarm."
 updated: "2026-12-29"

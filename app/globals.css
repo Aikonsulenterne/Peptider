@@ -52,7 +52,7 @@ img { display: block; max-width: 100%; }
 .tag.green { color: var(--yellow); }
 .h-xl { font-size: clamp(44px, 6vw, 84px); letter-spacing: -0.045em; line-height: 0.95; }
 .h-lg { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; }
-.section { padding: 36px 0; display: flex; flex-direction: column; gap: 28px; }
+.section { padding-top: 36px; padding-bottom: 36px; display: flex; flex-direction: column; gap: 28px; }
 .row-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; }
 
 /* cover + cards */
@@ -127,11 +127,60 @@ dd { margin: 0; }
 .foot .logo { font-size: 32px; color: var(--paper); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 20px; font-weight: 600; color: var(--paper); }
 
+/* tilgængelighed */
+.skip { position: absolute; left: -9999px; top: 8px; z-index: 10; background: var(--yellow); padding: 12px 20px; border-radius: 999px; font-weight: 600; }
+.skip:focus { left: 16px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.news :focus-visible { outline-color: var(--yellow); }
+
+/* menu */
+.nav a[aria-current] { background: var(--ink); color: var(--paper); }
+.menu-btn { display: none; background: var(--ink); color: var(--paper); border: 0; border-radius: 999px; padding: 12px 22px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; }
+.btn.light { background: var(--yellow); color: var(--ink); }
+
+/* evidens: hvor godt stoffet er undersøgt */
+.ev { display: inline-flex; gap: 10px; align-items: center; font-size: 14px; font-weight: 600; }
+.ev-bars { display: inline-flex; gap: 3px; align-items: flex-end; }
+.ev-bars i { width: 7px; height: 18px; border-radius: 3px; border: 2px solid var(--ink); }
+.ev-bars i:nth-child(1) { height: 10px; } .ev-bars i:nth-child(2) { height: 14px; }
+.ev-bars i.on { background: var(--ink); }
+.ev-box { display: flex; flex-direction: column; gap: 4px; }
+
+/* peptidfinder */
+.finder { display: flex; flex-direction: column; gap: 18px; }
+.finder-top { background: var(--ink); color: var(--paper); border-radius: 32px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.finder-top label { font-weight: 600; }
+.finder-top input { width: 100%; height: 60px; padding: 0 24px; border: 0; border-radius: 999px; font: 500 18px Inter, system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+.finder-top :focus-visible { outline-color: var(--yellow); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.filters button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--paper); background: none; color: var(--paper); font: 600 15px Inter, system-ui, sans-serif; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
+.pgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.pcard { height: 100%; background: var(--sand); border-radius: 24px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+.pcard-top { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+.pcard b { font-family: var(--display); font-weight: 800; font-size: 28px; line-height: 1; letter-spacing: -0.03em; }
+.pcard .t { color: var(--muted); font-size: 16px; line-height: 1.5; }
+.pcard .ev { margin-top: auto; }
+
+/* hop til afsnit */
+.jump { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; margin: -28px -24px; padding: 10px 24px; background: var(--paper); overflow-x: auto; scrollbar-width: none; }
+.jump a { flex: none; background: var(--pill); border-radius: 999px; padding: 11px 18px; font-size: 15px; font-weight: 600; }
+.block[id], aside[id], section[id] { scroll-margin-top: 84px; }
+
+/* hvad er peptider */
+.chain { display: grid; grid-template-columns: 210px 1fr; gap: 14px 24px; align-items: center; margin: 0; }
+.chain dt { font: 700 20px var(--display); letter-spacing: -0.02em; text-transform: none; color: var(--ink); }
+.chain dd { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.chain i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--ink); }
+.chain i:nth-child(3n+1) { background: var(--pink); } .chain i:nth-child(3n+2) { background: var(--yellow); } .chain i:nth-child(3n) { background: var(--lilac); }
+.chain span { margin-left: 6px; font-size: 15px; font-weight: 600; }
+.prose ol { margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 10px; }
+
 /* mobil */
 .home-hide { visibility: hidden; }
 @media (max-width: 640px) {
-  .home-hide { display: none; }
-  .top { justify-content: flex-start; }
+  .top { padding-top: 14px; padding-bottom: 14px; }
+  .top:has(.home-hide) { justify-content: flex-end; }
   .mast { flex-direction: column; align-items: center; gap: 10px; }
   .mast h1 { font-size: 25vw; }
   .mast .sticker { position: static; transform: rotate(-4deg); font-size: 18px; }
@@ -144,6 +193,20 @@ dd { margin: 0; }
   .prose { font-size: 17px; }
   .prow b { flex: 1 1 100%; font-size: 28px; }
   .news-in { padding-top: 48px; }
+  .finder-top { padding: 20px; border-radius: 24px; }
+  .filters button { padding: 0 14px; }
+  .pgrid { grid-template-columns: 1fr; gap: 10px; }
+  .pcard { padding: 18px 20px; gap: 8px; }
+  .pcard b { font-size: 25px; }
+  .grid4 { grid-template-columns: 1fr; gap: 10px; }
+  .fresh-card { padding: 18px; }
+  .fresh-top img { display: none; }
+  .grid3 { gap: 22px; }
+  .card { display: grid; grid-template-columns: 112px 1fr; gap: 6px 16px; align-items: start; }
+  .card img { grid-row: 1 / span 3; aspect-ratio: 1; border-radius: 18px; }
+  .card .tag { justify-self: start; } .card h3 { font-size: 21px; }
+  .q { gap: 8px; } .q .num { display: none; } .q h3 { font-size: 26px; }
+  .chain { grid-template-columns: 1fr; gap: 6px; } .chain dd { margin-bottom: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -151,4 +214,12 @@ dd { margin: 0; }
   .card, .pop { transition: none; }
   .card:hover, .pop:hover { transform: none; }
   html { scroll-behavior: auto; }
+}
+
+@media (max-width: 860px) {
+  .menu-btn { display: inline-block; }
+  .top { position: relative; }
+  .nav { display: none; }
+  .nav.open { display: flex; flex-direction: column; flex: 1 1 100%; }
+  .nav a { padding: 15px 20px; font-size: 17px; }
 }

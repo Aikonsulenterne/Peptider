@@ -3,6 +3,9 @@ name: "MOTS-c"
 status: "ikke-godkendt"
 fresh: true
 area: "Stofskifte"
+topic: "Træning"
+evidence: 1
+aliases: ["motsc", "mots c", "stofskifte"]
 teaser: "Kan det forbedre udholdenheden? FDA har ikke fundet data om brug hos mennesker."
 short: "MOTS-c omtales for sin mulige virkning på stofskiftet og udholdenheden. Stoffet er ikke godkendt, og FDA har ikke fundet data om brug hos mennesker."
 updated: "2026-12-29"

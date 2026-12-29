@@ -30,10 +30,10 @@ Færdig siden sidst: BPC-157-profilen fik forsøgene med mennesker skrevet ind 2
 
 | Klynge | Primært søgeord | Volumen | Sværhedsgrad | Hensigt | Side |
 | --- | --- | --- | --- | --- | --- |
-| Hvad er peptider | peptider | 6.600 | 22 | Information | mangler |
-| Hvad er peptider | hvad er peptider | 1.900 | 21 | Information | mangler |
-| Hvad er peptider | peptid | 1.300 | 20 | Information | mangler |
-| Hvad er peptider | peptider bivirkninger | 0 | 0 | ingen data | mangler |
+| Hvad er peptider | peptider | 6.600 | 22 | Information | /hvad-er-peptider |
+| Hvad er peptider | hvad er peptider | 1.900 | 21 | Information | /hvad-er-peptider |
+| Hvad er peptider | peptid | 1.300 | 20 | Information | /hvad-er-peptider |
+| Hvad er peptider | peptider bivirkninger | 0 | 0 | ingen data | /hvad-er-peptider |
 | Peptider i hudpleje | peptider hud | 30 | 0 | ingen data | mangler |
 | Peptider i hudpleje | kollagen peptider | 110 | 11 | Information | mangler |
 | Peptider i hudpleje | peptider til hud | ingen data | ingen data | ingen data | mangler |

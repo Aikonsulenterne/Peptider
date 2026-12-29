@@ -2,6 +2,9 @@
 name: "Ipamorelin"
 status: "doping"
 area: "Væksthormon"
+topic: "Træning"
+evidence: 2
+aliases: ["væksthormon", "søvn"]
 teaser: "Peptidet står på dopinglisten og omtales blandt andet for sin mulige virkning på søvnen."
 short: "Ipamorelin får kroppen til at frigive væksthormon. Stoffet er klassificeret som doping og er ikke godkendt som lægemiddel."
 updated: "2026-12-29"

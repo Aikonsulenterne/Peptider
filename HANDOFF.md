@@ -94,6 +94,13 @@ is live. Start Quick wins when Search Console has about a month of data.
 
 Semrush costs API units per row. Cap the clustering run at about 300 units and use database `dk`.
 
+## Navigation and finder (29 December 2026)
+
+- `/hvad-er-peptider` is the entry page for beginners. The home page and footer link to it.
+- `lib/Finder.js` is the search and filter used on the home page and `/peptider`. It reads `topic`, `evidence` and `aliases`.
+- `lib/Nav.js` is the menu (one button on mobile). The newsletter button appears only when `newsletterAction` is set.
+- The contact section on "Om os" appears only when `contactEmail` is set in `site.config.mjs`.
+
 ## Rules that are easy to break
 
 - **Health content.** Every claim needs a primary source that the agent actually opened. No dosing, no
@@ -116,7 +123,7 @@ Semrush costs API units per row. Cap the clustering run at about 300 units and u
 
 - Final name and domain. "Sekvens" is a working name; other Danish companies use it.
 - Where agent reports go besides `reports/`: Slack, email or nothing.
-- Contact email for the "Om os" page (`[KONTAKT-MAIL]`).
+- Contact email and a responsible name for the "Om os" page (`contactEmail` in `site.config.mjs`).
 - A named pharmacist or doctor as professional reviewer.
 - A lawyer's sign-off before any commission links go live.
 
