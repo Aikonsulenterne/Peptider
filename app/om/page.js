@@ -33,6 +33,15 @@ export default function Om() {
           </div>
         </section>
 
+        {site.responsible && (
+          <section className="block sand">
+            <div className="qhead"><h2>Hvem står bag?</h2></div>
+            <div className="prose">
+              <p>{site.responsible} er ansvarlig for {site.name}. Læs også, <a href="/privatliv">hvordan vi passer på dine oplysninger</a>.</p>
+            </div>
+          </section>
+        )}
+
         {site.contactEmail && (
         <section className="block sand">
           <div className="qhead"><h2>Fandt du en fejl?</h2></div>
