@@ -78,5 +78,10 @@ Færdig siden sidst: Profilen om tirzepatid (Mounjaro og Zepbound) blev skrevet 
 | Lovlighed | er peptider lovlige | ingen data | ingen data | ingen data | /lovlighed |
 | Lovlighed | peptider lovligt | ingen data | ingen data | ingen data | /lovlighed |
 | Lovlighed | køb peptider | ingen data | ingen data | Køb: svar med status og lovlighed | /lovlighed |
+| Hårtab | hårtab kvinder | 1.300 | 14 | Information | /haartab |
+| Hårtab | hårtab | 880 | 25 | Information | /haartab |
+| Hårtab | hårtab mænd | 390 | 18 | Information | /haartab |
+| Hårtab | peptider hår | 20 | 0 | ingen data | /haartab |
+| Hårtab | hårtab vægttab | 20 | 0 | ingen data | /haartab |
 
 "Ingen data" betyder, at Semrush ikke returnerede søgeordet. Det er ikke det samme som, at ingen søger på det.

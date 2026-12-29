@@ -144,7 +144,7 @@ export default function Bivirkninger() {
         <section className="block sand">
           <h3 style={{ fontSize: 28 }}>Taber man håret?</h3>
           <div className="prose">
-            <p>Nogle gør. I forsøgene med Wegovy var det 2,5 % mod 1,0 % med placebo. Med en nyere og højere styrke var det 5,3 %. Det skete oftere for dem, der tabte sig mest, og de fleste kom sig, mens de fortsatte behandlingen.</p>
+            <p>Nogle gør. I forsøgene med Wegovy var det 2,5 % mod 1,0 % med placebo. Med en nyere og højere styrke var det 5,3 %. Det skete oftere for dem, der tabte sig mest, og de fleste kom sig, mens de fortsatte behandlingen. <Link href="/haartab">Læs mere om hårtab og vægttabsmedicin</Link>.</p>
           </div>
         </section>
 

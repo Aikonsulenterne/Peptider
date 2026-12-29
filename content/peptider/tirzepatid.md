@@ -79,7 +79,7 @@ De fleste bivirkninger kommer fra mave og tarm. I SURMOUNT-1 var de som regel le
 - **Diarré:** 22 % og 8 %
 - **Forstoppelse:** 16 % og 6 %
 - **Opkast:** 11 % og 2 %
-- **Hårtab:** 5 % og 1 %
+- **Hårtab:** 5 % og 1 % ([læs mere om hårtab](/haartab))
 
 Procenterne har vi selv regnet ud fra tallene i forsøgets registrering. Mellem 4,3 og 7,1 % stoppede på grund af bivirkninger mod 2,6 % med placebo.
 

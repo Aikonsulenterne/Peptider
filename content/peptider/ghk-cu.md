@@ -50,7 +50,7 @@ GHK er et lille peptid på tre aminosyrer, som findes naturligt i blodet. Når d
 
 - **Rynker, 2002:** 71 kvinder brugte en ansigtscreme med GHK-Cu i 12 uger. Forskerne meldte om tættere hud og færre fine linjer. Forsøget er kun lagt frem som et kort resumé på en kongres og aldrig udgivet i fuld længde.
 - **Efter laserbehandling, 2006:** 13 personer gennemførte. Hverken computermålinger eller uvildige bedømmere fandt, at GHK-Cu gav færre rynker eller bedre hud end den anden behandling.
-- **Øjenbryn, 2026:** 18 raske personer fik serum med GHK-Cu på den ene side og serum uden på den anden. Efter 12 uger var der flere og tykkere hår på den behandlede side. Det siger ikke noget om hårtab på hovedet.
+- **Øjenbryn, 2026:** 18 raske personer fik serum med GHK-Cu på den ene side og serum uden på den anden. Efter 12 uger var der flere og tykkere hår på den behandlede side. Det siger ikke noget om hårtab på hovedet. Læs mere om [hårtab og peptider](/haartab).
 
 **Indsprøjtning på mennesker.** Vi har ikke fundet et eneste kontrolleret forsøg. En gennemgang i Missouri Medicine fra 2026 når frem til det samme. Resultater fra en creme kan ikke fortælle, hvad der sker, når stoffet sprøjtes ind i kroppen.
 
