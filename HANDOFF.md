@@ -126,7 +126,7 @@ Semrush costs API units per row. Cap the clustering run at about 300 units and u
 
 - Final name and domain. "Sekvens" is a working name; other Danish companies use it.
 - Where agent reports go besides `reports/`: Slack, email or nothing.
-- Contact email and a responsible name for the "Om os" page (`contactEmail` in `site.config.mjs`).
+- A responsible name for the "Om os" page. The contact email is set: `kontakt@peptiden.dk`.
 - A named pharmacist or doctor as professional reviewer.
 - A lawyer's sign-off before any commission links go live.
 

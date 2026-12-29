@@ -8,7 +8,7 @@ export const site = {
   // peptiden.dk sender videre til www, så www er den rigtige adresse. NEXT_PUBLIC_SITE_URL kan overskrive den.
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.peptiden.dk',
   // Vises på "Om os". Tom = afsnittet om fejl skjules.
-  contactEmail: '',
+  contactEmail: 'kontakt@peptiden.dk',
   // Sæt til formularens adresse hos din nyhedsbrevsudbyder. Tom = formularen viser "åbner snart".
   newsletterAction: process.env.NEXT_PUBLIC_NEWSLETTER_ACTION || '',
   vision: 'Du skal kunne se, hvad vi faktisk ved om virkning og risiko, før du tager stilling til peptider.',
