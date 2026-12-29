@@ -19,3 +19,4 @@ Fotos fra Pexels, brugt efter Pexels' licens.
 - `reagensglas-stativ.jpg`: https://www.pexels.com/photo/8940348/
 - `laboratorie-blaat-lys.jpg`: https://www.pexels.com/photo/8533075/
 - `kolber-hylde.jpg`: https://www.pexels.com/photo/1146627/
+- `koekkenvaegt-baer.jpg`: https://www.pexels.com/photo/3743169/

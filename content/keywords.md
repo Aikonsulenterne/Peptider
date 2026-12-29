@@ -14,10 +14,9 @@ Search Console er ikke sat op endnu, så vi ved ikke, hvad sitet selv bliver vis
 3. **CagriSema.** "cagrisema" (1.900, sværhedsgrad 15). Stoffet blev godkendt i USA 17. december, men profilen er ikke
    gennemgået mod forsøgene endnu. Profilagenten tager den nu, hvor BPC-157 er skrevet færdig.
 
-Næste i køen: en profil om tirzepatid ("zepbound" 1.000, sværhedsgrad 13; sitet har ingen side) og
-brugernes egne oplevelser med Wegovy ("wegovy erfaringer" 720, sværhedsgrad 15; afventer Nicholas' beslutning om afsnittet).
+Næste i køen: brugernes egne oplevelser med Wegovy ("wegovy erfaringer" 720, sværhedsgrad 15; afventer Nicholas' beslutning om afsnittet).
 
-Færdig siden sidst: BPC-157-profilen fik forsøgene med mennesker skrevet ind 24. december.
+Færdig siden sidst: Profilen om tirzepatid (Mounjaro og Zepbound) blev skrevet 29. december. BPC-157-profilen fik forsøgene med mennesker skrevet ind 24. december.
 
 ## Kræver en beslutning fra Nicholas
 
@@ -68,10 +67,10 @@ Færdig siden sidst: BPC-157-profilen fik forsøgene med mennesker skrevet ind 2
 | Ozempic | ozempic | 12.100 | 47 | Information | /peptider/semaglutid |
 | Ozempic | ozempic bivirkninger | 1.600 | 40 | Information | /bivirkninger-wegovy-ozempic |
 | Ozempic | ozempic pris | 2.900 | 18 | Køb: svar med status og lovlighed | mangler |
-| Tirzepatid | mounjaro | ingen data | ingen data | ingen data | mangler |
-| Tirzepatid | tirzepatid | ingen data | ingen data | ingen data | mangler |
-| Tirzepatid | zepbound | 1.000 | 13 | Information | mangler |
-| Tirzepatid | mounjaro bivirkninger | ingen data | ingen data | ingen data | mangler |
+| Tirzepatid | mounjaro | ingen data | ingen data | ingen data | /peptider/tirzepatid |
+| Tirzepatid | tirzepatid | ingen data | ingen data | ingen data | /peptider/tirzepatid |
+| Tirzepatid | zepbound | 1.000 | 13 | Information | /peptider/tirzepatid |
+| Tirzepatid | mounjaro bivirkninger | ingen data | ingen data | ingen data | /peptider/tirzepatid |
 | Nye stoffer | tesamorelin | 480 | 38 | Information | mangler |
 | Nye stoffer | sermorelin | 170 | 10 | Information | mangler |
 | MOTS-c | mots-c | ingen data | ingen data | ingen data | /peptider/mots-c |

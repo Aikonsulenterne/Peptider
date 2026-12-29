@@ -50,7 +50,7 @@ Semaglutid er testet i store forsøg med mennesker. Her er tre af de vigtigste s
 
 ## Hvad oplever folk?
 
-I et britisk spørgeskema fra 2026 svarede 544 personer, der brugte eller havde brugt vægttabsmedicin af samme type. De fleste tog Mounjaro, som indeholder et andet stof, så tallene gælder ikke kun semaglutid:
+I et britisk spørgeskema fra 2026 svarede 544 personer, der brugte eller havde brugt vægttabsmedicin af samme type. Den mest brugte var Mounjaro, som indeholder et andet stof, [tirzepatid](/peptider/tirzepatid), så tallene gælder ikke kun semaglutid:
 
 - 93 % var tilfredse med virkningen på vægten.
 - 74 % havde oplevet forstoppelse, 59 % kvalme eller opkast og 49 % diarré. For de fleste var generne lette til moderate.
