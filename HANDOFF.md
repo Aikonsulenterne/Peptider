@@ -17,8 +17,8 @@ Updated 21 December 2026, evening.
 - The site is built and passes `npm run build` (25 static pages).
 - It is **not deployed**. The GitHub repo is `Aikonsulenterne/Peptider` (public). There is no Vercel project and no domain yet.
 - No agents are scheduled yet. Six agent briefs are ready in `agents/`.
-- Seed content: 4 news articles, 11 peptide profiles. Where studies have not been reviewed, the profile says
-  so ("Vi har endnu ikke gennemgået ...") instead of guessing. Do not replace that with unsourced text.
+- Seed content: 4 news articles, 11 peptide profiles. All 11 profiles were reviewed against the studies on
+  29 December 2026 and got a fourth section, "Hvad oplever folk?" (rules in `CLAUDE.md`).
 - **All Danish copy was rewritten on 21 December** to Nicholas's approved tone: every content file and every
   fixed string in the pages. Treat the current wording as approved. Match it; do not "improve" it unasked.
 - The language rules behind that tone are in `CLAUDE.md` under "Sprog". All agents must follow them.

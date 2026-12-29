@@ -6,11 +6,21 @@ Disse regler gælder for mennesker og agenter. En artikel, der bryder en af dem,
 
 ## Den røde tråd
 
-Hver artikel og hver peptidprofil har præcis tre H2-afsnit i denne rækkefølge:
+Hver artikel har præcis tre H2-afsnit i denne rækkefølge:
 
 1. `## Hvad påstås?`
 2. `## Hvad siger forskningen?` (i nyheder må den hedde `## Hvad siger kilden?`)
 3. `## Hvad er risikoen?`
+
+Peptidprofiler har fire: `## Hvad oplever folk?` står mellem forskningen og risikoen. Nicholas bad om afsnittet
+den 29. december 2026. Der gælder disse regler for det:
+
+- **Kun dokumenterede oplevelser:** hvad deltagere har fortalt i forsøg, spørgeskemaer, caserapporter og studier af
+  opslag på nettet. Kilden skal være åbnet. Gengiv aldrig enkelte opslag eller tal fra sælgeres hjemmesider.
+- **Skriv, hvad det ikke viser.** En oplevelse er ikke et bevis for virkning. Sig, om der manglede en kontrolgruppe,
+  og om indholdet af produktet var kendt.
+- **Findes der ingen undersøgelser, så skriv det.** Et tomt felt må ikke fyldes ud med gæt.
+- **Ingen "vi har endnu ikke gennemgået" på en udgivet profil.** Gennemgå studierne, før profilen udgives.
 
 ## Hårde regler
 

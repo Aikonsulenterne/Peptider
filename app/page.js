@@ -78,11 +78,12 @@ export default function Home() {
         </section>
 
         <section className="section">
-          <h2 className="h-xl">Tre spørgsmål. <span className="it">Hver gang.</span></h2>
+          <h2 className="h-xl">Fire spørgsmål. <span className="it">Nul hype.</span></h2>
           <div className="grid2" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
             <div className="block lilac q"><span className="num">1</span><h3>Hvad påstås?</h3><p>Vi tager fat i det, du hører på sociale medier eller i omklædningsrummet efter træning.</p></div>
             <div className="block yellow q"><span className="num">2</span><h3>Hvad siger forskningen?</h3><p>Et rotteforsøg kan lyde ret overbevisende, især hvis man glemmer at nævne rotterne. Vi viser, om forsøgene er lavet med celler, dyr eller mennesker.</p></div>
-            <div className="block pink q"><span className="num">3</span><h3>Hvad er risikoen?</h3><p>Vi gennemgår kendte bivirkninger og konkrete tilfælde. Du kan også se, hvilke regler der gælder.</p></div>
+            <div className="block sand q"><span className="num">3</span><h3>Hvad oplever folk?</h3><p>På peptidernes egne sider samler vi, hvad deltagere og brugere selv har fortalt. En oplevelse er ikke et bevis, og det skriver vi også.</p></div>
+            <div className="block pink q"><span className="num">4</span><h3>Hvad er risikoen?</h3><p>Vi gennemgår kendte bivirkninger og konkrete tilfælde. Du kan også se, hvilke regler der gælder.</p></div>
           </div>
         </section>
       </main>

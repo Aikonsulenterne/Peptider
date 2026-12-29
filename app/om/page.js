@@ -20,7 +20,7 @@ export default function Om() {
         <section className="block sand">
           <div className="qhead"><h2>Sådan arbejder vi</h2></div>
           <div className="prose">
-            <p>Du har set påstanden i en video. Nu hører du den igen i omklædningsrummet. Men hvor kommer den egentlig fra? Hos {site.name} undersøger vi sagen ved at stille tre spørgsmål. Hvad påstås? Hvad siger forskningen? Hvad er risikoen?</p>
+            <p>Du har set påstanden i en video. Nu hører du den igen i omklædningsrummet. Men hvor kommer den egentlig fra? Hos {site.name} undersøger vi sagen ved at stille tre spørgsmål. Hvad påstås? Hvad siger forskningen? Hvad er risikoen? På siderne om de enkelte peptider spørger vi også, hvad folk selv oplever.</p>
             <p>Vi skriver nyhederne med hjælp fra AI. Øverst i hver artikel kan du se, hvilken kilde vi har brugt, og følge linket til den. Inden vi udgiver artiklen, tjekker vi den op mod kilden.</p>
             <p>Vi giver ingen råd om dosering og linker ikke til forhandlere af peptider.</p>
           </div>
