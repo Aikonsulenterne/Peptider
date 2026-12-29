@@ -57,16 +57,16 @@ Færdig siden sidst: BPC-157-profilen fik forsøgene med mennesker skrevet ind 2
 | Retatrutid | retatrutid | ingen data | ingen data | ingen data | /peptider/retatrutid |
 | Retatrutid | retatrutid danmark | ingen data | ingen data | ingen data | /peptider/retatrutid |
 | Semaglutid | semaglutid | 1.900 | 41 | Information | /peptider/semaglutid |
-| Semaglutid | semaglutid bivirkninger | 110 | 44 | Information | /peptider/semaglutid |
+| Semaglutid | semaglutid bivirkninger | 110 | 44 | Information | /bivirkninger-wegovy-ozempic |
 | Semaglutid | semaglutid pris | 20 | 0 | Køb: svar med status og lovlighed | mangler |
 | Wegovy | wegovy | 2.900 | 43 | Information | /peptider/semaglutid |
-| Wegovy | wegovy bivirkninger | 6.600 | 37 | ingen data | /peptider/semaglutid |
+| Wegovy | wegovy bivirkninger | 6.600 | 37 | ingen data | /bivirkninger-wegovy-ozempic |
 | Wegovy | wegovy erfaringer | 720 | 15 | Information | mangler |
 | Wegovy | wegovy pille | ingen data | ingen data | ingen data | /peptider/semaglutid |
 | Wegovy | stoppe med wegovy | ingen data | ingen data | ingen data | /peptider/semaglutid |
 | Wegovy pris | wegovy pris | 18.100 | 38 | Køb: svar med status og lovlighed | mangler |
 | Ozempic | ozempic | 12.100 | 47 | Information | /peptider/semaglutid |
-| Ozempic | ozempic bivirkninger | 1.600 | 40 | Information | /peptider/semaglutid |
+| Ozempic | ozempic bivirkninger | 1.600 | 40 | Information | /bivirkninger-wegovy-ozempic |
 | Ozempic | ozempic pris | 2.900 | 18 | Køb: svar med status og lovlighed | mangler |
 | Tirzepatid | mounjaro | ingen data | ingen data | ingen data | mangler |
 | Tirzepatid | tirzepatid | ingen data | ingen data | ingen data | mangler |

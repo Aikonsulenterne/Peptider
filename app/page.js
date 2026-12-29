@@ -34,6 +34,7 @@ export default function Home() {
         <section className="section" id="find-peptid">
           <h2 className="h-xl">Slå et <span className="it">peptid</span> op</h2>
           <Finder items={finderItems(peptides)} />
+          <Link href="/bivirkninger-wegovy-ozempic" className="linkrow pop">Tager du Wegovy eller Ozempic? Se bivirkningerne, og hvornår du skal søge læge</Link>
         </section>
 
         <section className="section">

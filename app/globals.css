@@ -176,6 +176,22 @@ dd { margin: 0; }
 .chain span { margin-left: 6px; font-size: 15px; font-weight: 600; }
 .prose ol { margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 10px; }
 
+/* tal i søjler: en rigtig tabel, så alle værdier også står som tekst */
+.bars { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: 24px; padding: 20px; display: grid; gap: 16px; }
+.bars caption, .bars thead, .bars tbody { display: block; text-align: left; }
+.bars thead tr { display: flex; gap: 20px; font-size: 14px; }
+.bars thead th:first-child { position: absolute; left: -9999px; }
+.bars thead i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; background: #7c8a83; }
+.bars thead i.med, .bar.med { background: var(--ink); }
+.bars tbody tr { display: block; padding: 12px 0; border-top: 1px solid var(--pill); }
+.bars tbody th { display: block; text-align: left; margin-bottom: 6px; }
+.bars td { display: flex; align-items: center; gap: 10px; padding: 0; margin-top: 2px; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.bar { height: 14px; border-radius: 0 4px 4px 0; background: #7c8a83; width: calc((100% - 80px) * var(--v)); }
+.days { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+.days > div { flex: 1 1 150px; background: var(--paper); border-radius: 20px; padding: 18px 20px; }
+.days dd { font: 800 44px/1 var(--display); letter-spacing: -0.03em; margin-top: 6px; }
+.days dd span { font: 600 16px Inter, system-ui, sans-serif; letter-spacing: 0; }
+
 /* mobil */
 .home-hide { visibility: hidden; }
 @media (max-width: 640px) {
