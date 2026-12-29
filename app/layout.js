@@ -4,6 +4,7 @@ import { Footer } from '../lib/ui';
 
 export const metadata = {
   metadataBase: new URL(site.url),
+  alternates: { canonical: './' },
   title: { default: `${site.name} – ${site.tagline}`, template: `%s – ${site.name}` },
   description: site.description,
   openGraph: { siteName: site.name, locale: 'da_DK', type: 'website' },
