@@ -8,7 +8,7 @@ evidence: 3
 aliases: ["retatrutide", "reta"]
 teaser: "Eli Lilly undersøger et middel til vægttab, der aktiverer receptorer for tre hormoner."
 short: "Retatrutid har givet store vægttab i forsøg med mennesker, men det er ikke godkendt endnu. Det, der sælges på nettet, er ikke det samme som medicinen i forsøgene, og ingen har kontrolleret indholdet."
-updated: "2026-12-29"
+updated: "2026-12-30"
 image: "/img/reagensglas-farver.jpg"
 imageAlt: "Reagensglas med farvede væsker i et stativ"
 facts:
@@ -29,6 +29,8 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670051/"
   - name: "Missouri Medicine, 2026: risici ved peptider til indsprøjtning"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13585006/"
+  - name: "FDA: FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss (opdateret 18. december 2026)"
+    url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
 ---
 
 ## Hvad påstås?
@@ -73,3 +75,5 @@ To andre ting skilte sig ud:
 I det tidligere fase 2-forsøg steg pulsen også. Stigningen var størst efter 24 uger og blev derefter mindre.
 
 Retatrutid er stadig under afprøvning og er ikke godkendt. Alligevel bliver det solgt på nettet. Selv om der står retatrutid på etiketten, kan du ikke være sikker på, hvad produktet indeholder.
+
+Den amerikanske lægemiddelmyndighed FDA skriver, at retatrutid ikke indgår i noget godkendt lægemiddel og ikke er fundet sikkert og virksomt mod nogen sygdom. FDA har advaret firmaer, der har solgt stoffet mærket "til forskning" eller "ikke til mennesker", selv om det blev solgt direkte til forbrugere. Myndigheden har modtaget indberetninger om bivirkninger, også dødsfald, hos mennesker, der har brugt den slags produkter, og fraråder at købe dem. En indberetning viser ikke i sig selv, at produktet var årsagen.
