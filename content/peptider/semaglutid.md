@@ -7,7 +7,7 @@ evidence: 3
 aliases: ["semaglutide", "wegovy", "ozempic", "rybelsus", "glp-1"]
 teaser: "Det aktive stof i Wegovy og Ozempic. Hvilke bivirkninger kender vi?"
 short: "Semaglutid er det aktive stof i Wegovy og Ozempic. Begge lægemidler er godkendt og kræver en recept fra lægen."
-updated: "2026-12-29"
+updated: "2026-12-30"
 image: "/img/piller-blisterpakker.jpg"
 imageAlt: "Blisterpakker med piller på et træbord"
 facts:
@@ -34,6 +34,8 @@ sources:
     url: "https://www.ema.europa.eu/en/medicines/human/EPAR/wegovy"
   - name: "Lægemiddelstyrelsen: NAION og semaglutid"
     url: "https://laegemiddelstyrelsen.dk/da/nyheder/2025/prac-vurderer,-at-naion-kan-vaere-en-meget-sjaelden-bivirkning-ved-ozempic,-wegovy-og-rybelsus/"
+  - name: "FDA Drug Safety Communication, 9. november 2026: NAION og GLP-1-medicin"
+    url: "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
 ---
 
 ## Hvad påstås?
@@ -69,6 +71,6 @@ En samlet analyse af 21 forsøg med medicin af samme type fandt flere problemer 
 
 Du kan se tal, varighed og faresignaler samlet på siden om [bivirkninger ved Wegovy og Ozempic](/bivirkninger-wegovy-ozempic).
 
-Øjensygdommen NAION er vurderet som en meget sjælden bivirkning. Færre end 1 ud af 10.000 patienter forventes at få den. Den 28. juni 2026 havde Lægemiddelstyrelsen modtaget 77 danske indberetninger om NAION som mulig bivirkning. En indberetning viser ikke i sig selv, at medicinen var årsagen. Mister du pludselig synet helt eller delvist, skal du straks kontakte en læge.
+Øjensygdommen NAION er vurderet som en meget sjælden bivirkning. Færre end 1 ud af 10.000 patienter forventes at få den. Den 28. juni 2026 havde Lægemiddelstyrelsen modtaget 77 danske indberetninger om NAION som mulig bivirkning. En indberetning viser ikke i sig selv, at medicinen var årsagen. Mister du pludselig synet helt eller delvist, skal du straks kontakte en læge. I USA kræver lægemiddelmyndigheden FDA siden november 2026 en advarsel om NAION i produktinformationen for al medicin af typen. FDA kalder risikoen mulig og sygdommen sjælden.
 
 Hvis du ser semaglutid til salg uden recept på nettet, kan du ikke være sikker på, hvad produktet indeholder. Receptpligtig medicin skal købes på et apotek efter aftale med en læge.

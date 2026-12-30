@@ -7,7 +7,7 @@ evidence: 3
 aliases: ["tirzepatide", "mounjaro", "zepbound", "monjaro", "munjaro", "glp-1", "gip"]
 teaser: "Det aktive stof i Mounjaro. Hvor stort er vægttabet, og hvad er bivirkningerne?"
 short: "Tirzepatid er det aktive stof i Mounjaro. Det er godkendt til type 2-diabetes og til vægttab hos voksne med svær overvægt, eller med overvægt og mindst én sygdom, der hænger sammen med vægten. Det kræver en recept fra lægen."
-updated: "2026-12-29"
+updated: "2026-12-30"
 image: "/img/koekkenvaegt-baer.jpg"
 imageAlt: "Hindbær og brombær på en køkkenvægt, omgivet af avocado, jordbær, mandler og grønne blade"
 facts:
@@ -42,6 +42,8 @@ sources:
     url: "https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management"
   - name: "JAMA Network Open, 2025: øjensygdommen NAION"
     url: "https://pubmed.ncbi.nlm.nih.gov/40788646/"
+  - name: "FDA Drug Safety Communication, 9. november 2026: NAION og GLP-1-medicin"
+    url: "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
 ---
 
 ## Hvad påstås?
@@ -87,7 +89,7 @@ Procenterne har vi selv regnet ud fra tallene i forsøgets registrering. Mellem 
 
 **Alvorlige bivirkninger:** Den amerikanske lægemiddelmyndighed FDA advarer blandt andet om betændelse i bugspytkirtlen, problemer med galdeblæren, akut nyreskade og alvorlige allergiske reaktioner. Hos rotter gav stoffet svulster i skjoldbruskkirtlen. Man ved ikke, om det også kan ske hos mennesker. FDA skriver, at medicinen ikke bør bruges af personer, der selv har haft medullær kræft i skjoldbruskkirtlen eller har den i familien.
 
-**Synet:** Et studie af 159.398 personer med type 2-diabetes så på øjensygdommen NAION, der kan skade synet. I løbet af to år ramte den 0,04 % af dem, der fik semaglutid eller tirzepatid, og 0,02 % af de andre. Tallene er ikke delt op på de to stoffer, og studiet kan ikke vise, om medicinen var årsagen. Mister du pludselig synet helt eller delvist, skal du straks kontakte en læge.
+**Synet:** Et studie af 159.398 personer med type 2-diabetes så på øjensygdommen NAION, der kan skade synet. I løbet af to år ramte den 0,04 % af dem, der fik semaglutid eller tirzepatid, og 0,02 % af de andre. Tallene er ikke delt op på de to stoffer, og studiet kan ikke vise, om medicinen var årsagen. Mister du pludselig synet helt eller delvist, skal du straks kontakte en læge. Den amerikanske lægemiddelmyndighed FDA kræver siden november 2026 en advarsel om NAION i produktinformationen for al medicin af typen, også tirzepatid. FDA kalder risikoen mulig og sygdommen sjælden.
 
 Hvis du ser tirzepatid til salg uden recept på nettet, kan du ikke være sikker på, hvad produktet indeholder. Receptpligtig medicin skal købes på et apotek efter aftale med en læge.
 
