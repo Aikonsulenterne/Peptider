@@ -9,3 +9,8 @@ Valgt fra den 24. december 2026, fordi kanalen ser ud til at sælge det, videoen
 Valgt fra den 25. december 2026:
 
 - "What is a peptide? Animated video" fra PolyPeptide Group, der fremstiller peptider: https://www.youtube.com/watch?v=fUHZFY0WP4k
+
+Valgt fra den 1. januar 2027:
+
+- "Tirzepatide Explained: How Mounjaro and Zepbound Work" fra The Peptide Academy: uklart, hvem der står bag, og om kanalen sælger noget: https://www.youtube.com/watch?v=1RJ99IZo1TY
+- "Tirzepatide Dosing Explained ..." : titlen handler om doser: https://www.youtube.com/watch?v=KiUQ89kk8Do
